@@ -1,0 +1,39 @@
+# Build output
+/build/
+/build/classes/
+/build/generated-sources/
+/empty/
+/*.class
+*.jar
+*.war
+*.ear
+
+# NetBeans project files
+nbproject/private/
+nbproject/Makefile-*
+nbproject/Package-*
+nbproject/Config-*
+nbproject/genfiles.properties
+
+# IDE files
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Images and binaries (if not needed in repo)
+*.jpg
+*.png
+
+# Other
+manifest.mf
+/nbproject/private/
+/build/
